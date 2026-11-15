@@ -2,7 +2,7 @@
   "meta": {
     "description": "Story Memory: Tracks past newsletter stories to prevent duplicates",
     "version": "1.0",
-    "last_updated": "2026-11-08"
+    "last_updated": "2026-11-15"
   },
   "newsletters": {
     "2026-01-04": {
@@ -711,6 +711,54 @@
         "open-source",
         "ki-ausgaben"
       ]
+    },
+    "2026-11-15": {
+      "slug": "ai-weekly",
+      "type": "weekly",
+      "title": "AI Weekly #46/2026: Nvidia-Chef Huang tritt zurück, Anthropic geht an die Börse",
+      "stories": [
+        {
+          "title": "Nvidia-Chef Huang tritt zurück: Was IT-Einkäufer jetzt prüfen sollten",
+          "slug": "nvidia-chef-huang-tritt-zurueck-was-it-einkaeufer-jetzt-prue",
+          "section": "story_of_week",
+          "source_domain": "computerwoche.de"
+        },
+        {
+          "title": "EU-Omnibus: AI-Act-Pflichten rücken nach hinten",
+          "slug": "eu-omnibus-ai-act-pflichten-ruecken-nach-hinten",
+          "section": "top_story",
+          "source_domain": "heise.de"
+        },
+        {
+          "title": "Anthropic nennt Handelsstart und Preisspanne",
+          "slug": "anthropic-nennt-handelsstart-und-preisspanne",
+          "section": "top_story",
+          "source_domain": "heise.de"
+        },
+        {
+          "title": "Claude for Manufacturing: Plugin für die Fertigung",
+          "slug": "claude-for-manufacturing-plugin-fuer-die-fertigung",
+          "section": "top_story",
+          "source_domain": "the-decoder.de"
+        }
+      ],
+      "quick_hits": [
+        "Gemini 4 Hydrogen",
+        "Gemini-Preise",
+        "ChatGPT Wallet",
+        "Antigravity /teamwork"
+      ],
+      "all_tags": [
+        "ai",
+        "weekly",
+        "nvidia",
+        "anthropic",
+        "eu",
+        "ai-act",
+        "dsgvo",
+        "llama-cpp",
+        "agenten"
+      ]
     }
   },
   "index": {
@@ -733,6 +781,9 @@
       "cnbc.com": [
         "2026-02-08"
       ],
+      "computerwoche.de": [
+        "2026-11-15"
+      ],
       "fortune.com": [
         "2026-02-01"
       ],
@@ -743,7 +794,7 @@
         "2025-12-14"
       ],
       "heise.de": [
-        "2026-11-08"
+        "2026-11-15"
       ],
       "netzpolitik.org": [
         "2026-10-25"
@@ -762,6 +813,9 @@
       ],
       "the-decoder.com": [
         "2026-10-25"
+      ],
+      "the-decoder.de": [
+        "2026-11-15"
       ],
       "theregister.com": [
         "2026-02-01"
@@ -783,14 +837,20 @@
       "ads": [
         "2026-01-18"
       ],
+      "agenten": [
+        "2026-11-15"
+      ],
       "ai": [
-        "2026-11-08"
+        "2026-11-15"
+      ],
+      "ai-act": [
+        "2026-11-15"
       ],
       "aleph-alpha": [
         "2026-11-01"
       ],
       "anthropic": [
-        "2026-10-25"
+        "2026-11-15"
       ],
       "bci": [
         "2026-01-18"
@@ -850,10 +910,13 @@
         "2026-01-04"
       ],
       "dsgvo": [
-        "2026-10-25"
+        "2026-11-15"
       ],
       "enterprise": [
         "2026-02-08"
+      ],
+      "eu": [
+        "2026-11-15"
       ],
       "frontier": [
         "2026-02-08"
@@ -897,6 +960,9 @@
       "lawsuit": [
         "2026-02-01"
       ],
+      "llama-cpp": [
+        "2026-11-15"
+      ],
       "mars": [
         "2026-02-01"
       ],
@@ -916,7 +982,7 @@
         "2026-02-01"
       ],
       "nvidia": [
-        "2026-10-19"
+        "2026-11-15"
       ],
       "o3": [
         "2025-12-21"
@@ -955,7 +1021,7 @@
         "2026-11-01"
       ],
       "weekly": [
-        "2026-11-08"
+        "2026-11-15"
       ],
       "zero-days": [
         "2026-02-08"
@@ -1002,7 +1068,11 @@
       "oracle-fusion-geschaeftsablaeufe-per-chatgpt-ausloesen": "2026-11-01",
       "openai-uebernimmt-pierre-computer-und-baut-konkurrenz-zu-git": "2026-11-08",
       "ki-task-force-der-bundesregierung-nennt-ziele-bis-2030": "2026-11-08",
-      "proteste-gegen-ki-rechenzentren-erreichen-europa": "2026-11-08"
+      "proteste-gegen-ki-rechenzentren-erreichen-europa": "2026-11-08",
+      "nvidia-chef-huang-tritt-zurueck-was-it-einkaeufer-jetzt-prue": "2026-11-15",
+      "eu-omnibus-ai-act-pflichten-ruecken-nach-hinten": "2026-11-15",
+      "anthropic-nennt-handelsstart-und-preisspanne": "2026-11-15",
+      "claude-for-manufacturing-plugin-fuer-die-fertigung": "2026-11-15"
     }
   }
 }
