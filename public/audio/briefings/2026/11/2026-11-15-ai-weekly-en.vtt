@@ -1,0 +1,260 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:01.534
+AI Weekly, week 46.
+
+00:00:01.534 --> 00:00:05.330
+The weekly briefing on artificial intelligence.
+
+00:00:05.330 --> 00:00:10.983
+Created automatically with AI, not read by a human before publication.
+
+00:00:10.983 --> 00:00:14.132
+Please report errors to ai@bks-lab.com.
+
+00:00:15.532 --> 00:00:16.545
+The key points.
+
+00:00:16.545 --> 00:00:24.180
+Nvidia: CEO Jensen Huang has stepped down with immediate effect, and CFO Colette Kress leads on an interim basis.
+
+00:00:24.180 --> 00:00:29.923
+Analysts urge calm, but also a fresh look at concentration risk in AI infrastructure.
+
+00:00:29.923 --> 00:00:38.098
+EU Omnibus: The already negotiated AI omnibus pushes the AI Act's high-risk obligations to December 2027 and August 2028.
+
+00:00:38.098 --> 00:00:48.638
+Anthropic: The stock is due to start trading on November 19, the preliminary price range is 70 to 78 US dollars, and the final price follows on November 18.
+
+00:00:50.038 --> 00:00:51.573
+Our story of the week.
+
+00:00:51.573 --> 00:00:54.861
+Nvidia CEO Huang Steps Down: What IT Buyers Should Check Now.
+
+00:00:54.861 --> 00:00:59.280
+Nvidia has announced that CEO Jensen Huang has stepped down with immediate effect.
+
+00:00:59.280 --> 00:01:04.939
+Former CFO Colette Kress takes over as interim CEO, and the board is searching for a permanent successor.
+
+00:01:04.939 --> 00:01:11.245
+According to the report, the trigger was news of alleged affairs by Huang, including one with an alleged Chinese spy.
+
+00:01:11.245 --> 00:01:15.018
+For buyers of AI infrastructure, this is more than a personnel matter.
+
+00:01:15.018 --> 00:01:19.707
+According to analyst Carmi Levy, Nvidia's market share has long been around 90 percent.
+
+00:01:19.707 --> 00:01:25.581
+Levy considers it possible that a weakened Nvidia could delay deliveries and slow projects in the short term.
+
+00:01:25.581 --> 00:01:29.947
+It is also an open question whether the company can stick to its product roadmap.
+
+00:01:29.947 --> 00:01:43.152
+Stephanie Balaouras, Vice President at Forrester, advises technology leaders not to overreact, but to use the CEO change at Nvidia as a reason to reassess concentration risk in their AI infrastructure, their suppliers and their investment plans.
+
+00:01:43.152 --> 00:01:45.685
+Critical voices: Levy also sees an opportunity.
+
+00:01:45.685 --> 00:01:53.823
+In the long run, a more diverse vendor market could free customers from dependence on a single provider, though in the short term that comes at a cost.
+
+00:01:53.823 --> 00:01:58.889
+These assessments are analyst opinions, and the article is based on a text from Network World.
+
+00:01:58.889 --> 00:02:00.452
+What it means for you: Watch.
+
+00:02:00.452 --> 00:02:07.297
+IT leaders with running or planned Nvidia projects should calmly map, as a precaution, which systems depend on Nvidia hardware.
+
+00:02:08.697 --> 00:02:13.137
+Next: EU Omnibus: AI Act Obligations Move Back.
+
+00:02:13.137 --> 00:02:25.384
+In the already negotiated AI omnibus, the AI Act's high-risk obligations for systems under Annex III are postponed to December 2027, and for products under Annex I to August 2028.
+
+00:02:25.384 --> 00:02:34.279
+According to the report, small mid-caps no longer have to keep a record of processing activities, except for high-risk processing.
+
+00:02:34.279 --> 00:02:37.837
+The article calls the promised relief small in part.
+
+00:02:37.837 --> 00:02:45.295
+The trilogue with the Council and the Commission on the data protection part is likely to begin only in 2027.
+
+00:02:45.295 --> 00:02:57.337
+In a Bitkom survey, 90 percent of companies consider a targeted G-D-P-R reform necessary, and 88 percent complain about uncertainty over the exact data protection requirements.
+
+00:02:57.337 --> 00:03:03.838
+The article reads this not as a call for less oversight, but for more guidance and orientation.
+
+00:03:03.838 --> 00:03:10.269
+The positions of Ralf Bendrath and Max von Grafenstein in the article are individual opinions.
+
+00:03:10.269 --> 00:03:12.253
+What it means for you: Watch.
+
+00:03:12.253 --> 00:03:22.243
+Anyone introducing high-risk AI can stretch the timeline, but should not pause documentation while the data protection part is still unnegotiated.
+
+00:03:22.243 --> 00:03:25.817
+Next: Anthropic Names Trading Start and Price Range.
+
+00:03:25.817 --> 00:03:31.181
+Trading in Anthropic shares is due to begin on November 19, provided approval arrives in time.
+
+00:03:31.181 --> 00:03:34.491
+Anthropic currently expects 70 to 78 US dollars per share.
+
+00:03:34.491 --> 00:03:40.312
+The company wants to sell up to about 801 million shares and raise up to about 64 bn US dollars gross.
+
+00:03:40.312 --> 00:03:43.850
+In Europe, the same issue price applies as in the US offering.
+
+00:03:43.850 --> 00:03:53.038
+Anthropic is expected to set the final price on November 18, it depends on market conditions and demand, and an allocation of the desired size is not guaranteed.
+
+00:03:53.038 --> 00:03:58.231
+Heise points out that Anthropic itself discloses billions in risks in its filing documents.
+
+00:03:58.231 --> 00:04:01.256
+The figures come from Anthropic's FAQ and prospectus.
+
+00:04:01.256 --> 00:04:02.911
+What it means for you: Watch.
+
+00:04:02.911 --> 00:04:10.101
+Anyone using Claude in production can take the IPO as a prompt to review contract terms and price commitments with the vendor.
+
+00:04:10.101 --> 00:04:14.702
+Next: Claude for Manufacturing: A Plugin for the Factory Floor.
+
+00:04:14.702 --> 00:04:20.035
+According to the vendor, the new plugin ships with 17 specific skills, including drafting quotes.
+
+00:04:20.035 --> 00:04:23.884
+It connects Autodesk Fusion, Oracle NetSuite, Microsoft 365 and Infor.
+
+00:04:23.884 --> 00:04:30.812
+Claude triggers replacement orders for delivery delays only through an additional Infor plugin, and only after human approval.
+
+00:04:30.812 --> 00:04:36.365
+It does not control machines on the shop floor, and it is available to Team and Enterprise customers.
+
+00:04:36.365 --> 00:04:37.960
+What it means for you: Watch.
+
+00:04:37.960 --> 00:04:43.348
+Manufacturers that use Infor should define the approval steps for automatic orders internally now.
+
+00:04:44.748 --> 00:04:45.823
+In brief.
+
+00:04:45.823 --> 00:04:57.387
+Noted briefly: Gemini 4 Hydrogen: Google prices the model at 1.50 US dollars per million input tokens and 7.50 US dollars per million output tokens, unchanged from 3.8 Flash.
+
+00:04:57.387 --> 00:05:06.624
+Gemini pricing: For Carbon and Argon, prices rise next month from 2/10 to 4/20 US dollars per million input and output tokens respectively.
+
+00:05:06.624 --> 00:05:18.786
+ChatGPT Wallet: AI agents can shop, users approve purchases via Face ID or fingerprint, initially only for a limited number of US Pro subscribers, and Amazon already blocks AI agents.
+
+00:05:18.786 --> 00:05:33.141
+Antigravity /teamwork: According to Google Research, the Rust rewrite of libgav1 reaches 100 percent bit parity in a broad conformance test suite and became 20-30 percent faster than the C++ original, a vendor claim.
+
+00:05:34.541 --> 00:05:35.736
+Tool of the week.
+
+00:05:35.736 --> 00:05:43.391
+llama.cpp v1.0.0: Release 1.0.0 with a new versioning rule for the library for running AI locally.
+
+00:05:43.391 --> 00:05:49.952
+llama.cpp and ggml will in future mark API and ABI breaks with a major version bump.
+
+00:05:49.952 --> 00:05:58.545
+According to the team, the project supports more than 150 architecture variants and has existed for 3.5 years.
+
+00:05:58.545 --> 00:06:09.402
+Especially useful for teams running models on their own hardware, because breaking changes are announced instead of arriving as a surprise.
+
+00:06:09.402 --> 00:06:10.574
+To the project.
+
+00:06:11.974 --> 00:06:13.272
+Fail of the week.
+
+00:06:13.272 --> 00:06:16.050
+Meta accesses photos and videos without consent.
+
+00:06:16.050 --> 00:06:20.044
+Italy's data protection authority has fined Meta Platforms 805 m EUR.
+
+00:06:20.044 --> 00:06:22.996
+An estimated 20 million Android users are affected.
+
+00:06:22.996 --> 00:06:29.769
+Meta allegedly accessed users' photos and videos without asking for their consent and without sufficient information.
+
+00:06:29.769 --> 00:06:31.853
+The figures come from the regulator.
+
+00:06:31.853 --> 00:06:37.236
+Cause: According to the regulator, consent and sufficient information for users were missing.
+
+00:06:37.236 --> 00:06:43.545
+What we learn: Anyone building access to user data on devices needs explicit consent before the first access.
+
+00:06:44.945 --> 00:06:46.187
+Number of the week.
+
+00:06:46.187 --> 00:06:56.193
+151 m EUR: Annual lobbying spend of the digital industry in the EU according to heise, citing figures from LobbyControl and Corporate Europe Observatory.
+
+00:06:56.193 --> 00:07:06.133
+The digital industry now spends 151 million euros a year on lobbying in the EU, according to figures from LobbyControl and Corporate Europe Observatory.
+
+00:07:06.133 --> 00:07:09.402
+Meta alone accounts for ten million euros of that.
+
+00:07:09.402 --> 00:07:16.988
+The sum puts the ongoing omnibus negotiations in context: the industry has a considerable interest in their outcome.
+
+00:07:18.388 --> 00:07:20.504
+The reading list for the weekend.
+
+00:07:20.504 --> 00:07:30.249
+For the weekend: Digital Fairness Act: Eine verpasste Chance: Commentary on why the Commission's draft barely tackles tracking and data trading (5 min).
+
+00:07:30.249 --> 00:07:40.572
+Google DeepMind just mathematically verified key parts of Signal: How agentic AI formally verifies parts of the Signal protocol and where the limits lie (4 min).
+
+00:07:40.572 --> 00:07:48.907
+Nvidia privately confirmed it could track chips to fight smuggling: Background on chip security after Huang's resignation (4 min).
+
+00:07:50.307 --> 00:07:51.002
+The outlook.
+
+00:07:51.002 --> 00:07:55.924
+Trading start of the Anthropic stock on November 19, provided approval comes in time.
+
+00:07:55.924 --> 00:08:01.715
+Start of the trilogue on the data protection part of the omnibus, not until 2027 according to heise.
+
+00:08:01.715 --> 00:08:05.131
+Price increase for Gemini Carbon and Argon from next month.
+
+00:08:06.531 --> 00:08:08.262
+That was AI Weekly for week 46.
+
+00:08:08.262 --> 00:08:10.440
+All sources are in the written edition.
+
+00:08:10.440 --> 00:08:11.334
+Until next week.
+
