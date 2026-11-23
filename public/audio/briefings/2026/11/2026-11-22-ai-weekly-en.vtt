@@ -1,0 +1,251 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:01.530
+AI Weekly, week 47.
+
+00:00:01.530 --> 00:00:05.314
+The weekly briefing on artificial intelligence.
+
+00:00:05.314 --> 00:00:10.951
+Created automatically with AI, not read by a human before publication.
+
+00:00:10.951 --> 00:00:14.091
+Please report errors to ai@bks-lab.com.
+
+00:00:15.491 --> 00:00:16.544
+The key points.
+
+00:00:16.544 --> 00:00:28.972
+OpenAI: GPT-6.2 Astra costs 20% less than GPT-6 Astra and, by the vendor's own rating, is the first externally released OpenAI model at the "High" level for AI self-improvement.
+
+00:00:28.972 --> 00:00:40.207
+BSI: The time to the first known exploitation of a vulnerability fell to 8 days in Q2 2026, and small and mid-sized companies are seen as especially vulnerable.
+
+00:00:40.207 --> 00:00:47.369
+Telekom and Mistral: 100 million euros go into Mistral's Series D round, and a partnership is planned.
+
+00:00:47.369 --> 00:00:55.022
+Microsoft: Word, Excel and PowerPoint now run in Copilot, while the price for Autopilot agents is still open.
+
+00:00:56.422 --> 00:00:57.714
+Our story of the week.
+
+00:00:57.714 --> 00:01:02.256
+OpenAI GPT-6.2: cheaper Astra, first "High" rating for self-improvement.
+
+00:01:02.256 --> 00:01:09.133
+OpenAI cuts API prices for regular input and output tokens on GPT-6.2 Astra by 20% compared with GPT-6 Astra.
+
+00:01:09.133 --> 00:01:16.514
+According to OpenAI, Astra costs 8 USD for input, 0.40 USD for cached input and 40 USD for output per million tokens.
+
+00:01:16.514 --> 00:01:20.677
+The price for cached input drops by 60% compared with GPT-6 Astra.
+
+00:01:20.677 --> 00:01:30.329
+The cheaper variant Sol costs 2 USD for input, 0.10 USD for cached input and 10 USD for output per million tokens, which keeps the prices of GPT-6.1 Sol.
+
+00:01:30.329 --> 00:01:37.710
+Both models are available immediately for Plus, Pro, Enterprise and Edu in ChatGPT Work and Codex as well as via API.
+
+00:01:37.710 --> 00:01:43.514
+Eligible Enterprise and Edu users get the same access once their workspace admin enables it.
+
+00:01:43.514 --> 00:01:54.744
+The new element is the rating for self-improvement: "GPT-6.2 Astra is our first externally released model to meet the High threshold for AI Self-improvement" OpenAI, vendor page.
+
+00:01:54.744 --> 00:02:03.323
+On cybersecurity, OpenAI says Astra and Sol, like GPT-6 Astra before them, reach the "Critical" threshold in the Preparedness Framework.
+
+00:02:03.323 --> 00:02:11.966
+Critical voices: OpenAI itself concedes that the tighter safeguards also restrict legitimate vulnerability research and security testing.
+
+00:02:11.966 --> 00:02:18.212
+The vendor publishes the benchmark results itself, and some, such as GDPval v2, are internal tests.
+
+00:02:18.212 --> 00:02:20.293
+What it means for you: Check now.
+
+00:02:20.293 --> 00:02:32.532
+Anyone responsible for an OpenAI budget should test the cost and quality of Sol and Astra against the current model, and workspace admins in Enterprise accounts have to enable access themselves.
+
+00:02:33.932 --> 00:02:38.204
+Next: BSI annual report: only 8 days to exploit.
+
+00:02:38.204 --> 00:02:41.596
+The BSI rates the situation as tense to critical.
+
+00:02:41.596 --> 00:02:48.311
+The BSI Cyber Index, reported for the first time, averages 170 points, an increase of 50 percent.
+
+00:02:48.311 --> 00:02:54.195
+160 new vulnerabilities become known every day, 35 percent more than the year before.
+
+00:02:54.195 --> 00:03:06.378
+The time to the first known exploitation averaged 53 days in the previous reporting period and 25 days in the current one, and in the second quarter of 2026 it was only 8 days.
+
+00:03:06.378 --> 00:03:15.723
+BSI President Claudia Plattner says the agency is dealing with tools that enable cyberattacks in volumes and at speeds not seen before.
+
+00:03:15.723 --> 00:03:22.853
+The BSI names small and mid-sized companies as well as municipalities as especially vulnerable targets.
+
+00:03:22.853 --> 00:03:25.137
+What it means for you: Check now.
+
+00:03:25.137 --> 00:03:33.998
+IT leads at mid-sized companies should shorten patch cycles for externally reachable systems so that they sit well below 8 days.
+
+00:03:33.998 --> 00:03:38.418
+Next: Telekom invests 100 million euros in Mistral.
+
+00:03:38.418 --> 00:03:43.596
+Telekom's T.Capital Tech Fund has invested 100 million euros in Mistral's Series D round.
+
+00:03:43.596 --> 00:03:48.483
+According to Telekom, T.Capital manages over 2 billion euros on behalf of the group.
+
+00:03:48.483 --> 00:03:55.406
+The investment is described as a first step toward connecting Telekom's sovereign infrastructure with Mistral's models.
+
+00:03:55.406 --> 00:03:58.141
+A partnership is therefore only planned so far.
+
+00:03:58.141 --> 00:04:08.380
+Ferri Abolhassan, board member of Deutsche Telekom and CEO of T-Systems, says companies must be able to trust this technology and at the same time keep control over their data.
+
+00:04:08.380 --> 00:04:10.067
+What it means for you: Watch.
+
+00:04:10.067 --> 00:04:18.678
+Anyone looking for an alternative to US providers should follow announcements from Telekom and Mistral on joint offerings before planning contracts.
+
+00:04:18.678 --> 00:04:22.788
+Next: Microsoft Ignite: Office runs in Copilot.
+
+00:04:22.788 --> 00:04:27.474
+Microsoft has announced general availability of Word, Excel and PowerPoint in Copilot.
+
+00:04:27.474 --> 00:04:32.814
+According to the report, more than 40 large companies take part in the AI Transparency Initiative.
+
+00:04:32.814 --> 00:04:37.500
+The final price for the Autopilot agents is not yet set ahead of general availability.
+
+00:04:37.500 --> 00:04:43.875
+The working hours that agents support are estimated by a model, and the time actually saved is not measured directly.
+
+00:04:43.875 --> 00:04:51.776
+Trust remains the critical point: asked whether AI can be trusted, Microsoft CEO Satya Nadella reportedly answered that by definition you cannot.
+
+00:04:51.776 --> 00:04:58.805
+According to the report, it remains to be seen whether the safeguards against errors, unauthorized actions and data leakage work.
+
+00:04:58.805 --> 00:05:00.385
+What it means for you: Watch.
+
+00:05:00.385 --> 00:05:08.504
+Anyone using Microsoft 365 should only plan for Autopilot once the price is published, and should not use the claimed hours saved as a business case.
+
+00:05:09.904 --> 00:05:10.824
+In brief.
+
+00:05:10.824 --> 00:05:18.437
+In brief: Anthropic: The stock stood at 111.50 USD after its market debut, 33% above the IPO price of 83 USD.
+
+00:05:18.437 --> 00:05:24.373
+Anthropic offering: According to TechCrunch, the offering raises over 81 billion USD.
+
+00:05:24.373 --> 00:05:32.684
+Tax plans: Donald Trump threatens companies that build data centers abroad with a high tax but gave hardly any details.
+
+00:05:34.084 --> 00:05:35.516
+Tool of the week.
+
+00:05:35.516 --> 00:05:41.410
+Inkling 2 Mini: Open model from Thinking Machines Lab for local operation.
+
+00:05:41.410 --> 00:05:49.216
+Inkling 2 Mini has about 26 billion parameters in total and 3 billion active parameters per token.
+
+00:05:49.216 --> 00:06:01.960
+According to Hugging Face, it leads in 32 of 48 benchmarks in a comparison with Gemma 4 31 billion, Muse Glimmer, Qwen 3.8 27 billion and Nemotron 3.5 Super VL.
+
+00:06:01.960 --> 00:06:14.385
+Based on informal "vibe tests," the authors consider it at least comparable to Qwen 3.8 27 billion and see a need for further validation of that assessment.
+
+00:06:14.385 --> 00:06:23.067
+Especially useful for teams that want to test a model on their own hardware, because the data stays in house.
+
+00:06:23.067 --> 00:06:25.456
+Read the post on Hugging Face.
+
+00:06:26.856 --> 00:06:28.034
+Fail of the week.
+
+00:06:28.034 --> 00:06:38.106
+"Meta's AI agent Muse allegedly mixes up conversations" According to Reuters, internal chats among Meta employees show warnings about Muse, an app with over 10 million downloads.
+
+00:06:38.106 --> 00:06:42.632
+One employee reportedly described a conversation that was "not my conversation".
+
+00:06:42.632 --> 00:06:50.158
+Reuters could not determine whether Muse output real account balances and other sensitive data of other users or made the details up.
+
+00:06:50.158 --> 00:06:52.082
+Meta speaks of isolated incidents.
+
+00:06:52.082 --> 00:06:57.966
+According to the report, Reuters' own tests suggested the problem continued and could affect more users.
+
+00:06:57.966 --> 00:07:03.681
+Cause: Meta attributes the outputs to a bug that made the model hallucinate and has since been fixed.
+
+00:07:03.681 --> 00:07:10.754
+What we learn: Agents need strictly separated permissions and contexts for each user before they may access private messages.
+
+00:07:12.154 --> 00:07:13.322
+Number of the week.
+
+00:07:13.322 --> 00:07:19.902
+7.6 hours per week: Average time saved per Cisco employee with the MyAgent agent, according to Cisco's COO.
+
+00:07:19.902 --> 00:07:30.663
+Cisco COO Thimaya Subaiya says in an interview that the MyAgent agent saves each employee about 7.6 hours per week on average, and that around 90 percent of employees used it.
+
+00:07:30.663 --> 00:07:35.520
+It is a vendor claim from inside the company and not an independent comparison.
+
+00:07:35.520 --> 00:07:41.116
+It works as a guide for your own pilot projects but not as a commitment in a business case.
+
+00:07:42.516 --> 00:07:44.590
+The reading list for the weekend.
+
+00:07:44.590 --> 00:07:52.007
+For the weekend: Inkling 2 Mini: Technically deep piece on the architecture and benchmarks of the open model (15 min).
+
+00:07:52.007 --> 00:08:01.059
+Muse privacy invasions are freaking out Meta staffers: Accessible case study of what goes wrong with agents that can reach private data (8 min).
+
+00:08:01.059 --> 00:08:08.476
+Microsoft calls Copilot the new OS for work: Overview of the Ignite announcements for Microsoft 365 customers (6 min).
+
+00:08:09.876 --> 00:08:10.568
+The outlook.
+
+00:08:10.568 --> 00:08:17.374
+Terms of the planned Telekom-Mistral partnership: once they are published, an offer can be compared with US providers.
+
+00:08:17.374 --> 00:08:24.352
+Whether Muse is shown to have output real user data decides whether Meta must improve more than the bug it already fixed.
+
+00:08:25.752 --> 00:08:27.577
+That was AI Weekly for week 47.
+
+00:08:27.577 --> 00:08:29.874
+All sources are in the written edition.
+
+00:08:29.874 --> 00:08:30.816
+Until next week.
+

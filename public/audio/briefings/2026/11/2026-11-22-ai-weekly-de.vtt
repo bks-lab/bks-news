@@ -1,0 +1,266 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:02.166
+AI Weekly, Kalenderwoche 47.
+
+00:00:02.166 --> 00:00:05.878
+Der Wochenüberblick zur künstlichen Intelligenz.
+
+00:00:05.878 --> 00:00:12.297
+Automatisch erstellt mit KI, vor Veröffentlichung nicht von einem Menschen gelesen.
+
+00:00:12.297 --> 00:00:14.695
+Fehler bitte an ai@bks-lab.com.
+
+00:00:16.095 --> 00:00:17.733
+Das Wichtigste in Kürze.
+
+00:00:17.733 --> 00:00:31.175
+Open A.I.: GPT-6.2 Astra kostet 20 Prozent weniger als GPT-6 Astra und ist nach Einstufung des Herstellers das erste extern veröffentlichte OpenAI-Modell mit Stufe "High" bei KI-Selbstverbesserung.
+
+00:00:31.175 --> 00:00:36.634
+BSI: Die Zeit bis zur ersten bekannten Ausnutzung einer Schwachstelle fiel im 2.
+
+00:00:36.634 --> 00:00:40.796
+Quartal 2026 auf 8 Tage, KMU gelten als besonders verwundbar.
+
+00:00:40.796 --> 00:00:48.097
+Telekom und Mistral: 100 Millionen Euro fließen in Mistrals Series-D-Runde, eine Partnerschaft ist geplant.
+
+00:00:48.097 --> 00:00:55.603
+Microsoft: Word, Excel und PowerPoint laufen jetzt in Copilot, der Preis für Autopilot-Agenten steht noch aus.
+
+00:00:57.003 --> 00:00:58.693
+Zur Story der Woche.
+
+00:00:58.693 --> 00:00:59.247
+Open A.I.
+
+00:00:59.247 --> 00:01:03.372
+GPT-6.2: günstigeres Astra, erstmals "High" bei Selbstverbesserung.
+
+00:01:03.372 --> 00:01:03.927
+Open A.I.
+
+00:01:03.927 --> 00:01:10.823
+senkt die API-Preise für reguläre Input- und Output-Token bei GPT-6.2 Astra um 20 Prozent gegenüber GPT-6 Astra.
+
+00:01:10.823 --> 00:01:12.485
+Astra kostet laut Open A.I.
+
+00:01:12.485 --> 00:01:18.827
+8 US-Dollar für Input, 0,40 US-Dollar für gecachten Input und 40 US-Dollar für Output je Million Token.
+
+00:01:18.827 --> 00:01:23.260
+Für gecachten Input sinkt der Preis gegenüber GPT-6 Astra um 60 Prozent.
+
+00:01:23.260 --> 00:01:34.466
+Die günstigere Variante Sol kostet 2 US-Dollar für Input, 0,10 US-Dollar für gecachten Input und 10 US-Dollar für Output je Million Token und behält damit die Preise von GPT-6.1 Sol.
+
+00:01:34.466 --> 00:01:41.424
+Beide Modelle sind ab sofort für Plus, Pro, Enterprise und Edu in ChatGPT Work und Codex sowie per API verfügbar.
+
+00:01:41.424 --> 00:01:48.012
+Berechtigte Enterprise- und Edu-Nutzer erhalten denselben Zugang, sobald ihr Workspace-Admin ihn aktiviert.
+
+00:01:48.012 --> 00:01:59.341
+Neu ist die Einstufung bei der Selbstverbesserung: "GPT-6.2 Astra is our first externally released model to meet the High threshold for AI Self-improvement" Open A.I., Herstellerseite.
+
+00:01:59.341 --> 00:02:03.898
+Bei der Cybersicherheit erreichen Astra und Sol nach Angaben von Open A.I.
+
+00:02:03.898 --> 00:02:08.331
+wie schon GPT-6 Astra die Schwelle "Critical" im Preparedness Framework.
+
+00:02:08.331 --> 00:02:10.055
+Kritische Stimmen: Open A.I.
+
+00:02:10.055 --> 00:02:17.751
+räumt selbst ein, dass die engeren Schutzmechanismen auch legitime Schwachstellenforschung und Sicherheitstests einschränken.
+
+00:02:17.751 --> 00:02:24.216
+Die Benchmark-Ergebnisse veröffentlicht der Hersteller selbst, einzelne wie GDPval v2 sind interne Tests.
+
+00:02:24.216 --> 00:02:26.433
+Was heißt das für Sie: Jetzt prüfen.
+
+00:02:26.433 --> 00:02:38.378
+Wer ein OpenAI-Budget verantwortet, sollte Kosten und Qualität von Sol und Astra gegen das heutige Modell testen, und Workspace-Admins in Enterprise-Konten müssen den Zugang selbst freischalten.
+
+00:02:39.778 --> 00:02:46.218
+Weiter mit: BSI-Jahreslagebericht: nur noch 8 Tage bis zum Exploit.
+
+00:02:46.218 --> 00:02:50.270
+Das BSI stuft die Lage als "angespannt bis kritisch" ein.
+
+00:02:50.270 --> 00:02:57.521
+Der erstmals ausgewiesene BSI Cyber Index liegt im Schnitt bei 170 Punkten, ein Anstieg um 50 Prozent.
+
+00:02:57.521 --> 00:03:03.350
+Täglich werden 160 neue Sicherheitslücken bekannt, 35 Prozent mehr als im Vorjahr.
+
+00:03:03.350 --> 00:03:15.720
+Die Zeit bis zur ersten bekannten Ausnutzung betrug im vorherigen Berichtszeitraum durchschnittlich 53 Tage, im aktuellen 25 Tage und im zweiten Quartal 2026 nur noch 8 Tage.
+
+00:03:15.720 --> 00:03:33.918
+BSI-Präsidentin Claudia Plattner sagt: "Wir haben es mit Werkzeugen zu tun, die Cyberangriffe in bisher unbekannten Mengen und Geschwindigkeiten ermöglichen." Kleine und mittlere Unternehmen sowie Kommunen nennt das BSI besonders verwundbare Angriffsziele.
+
+00:03:33.918 --> 00:03:36.477
+Was heißt das für Sie: Jetzt prüfen.
+
+00:03:36.477 --> 00:03:46.003
+Die IT-Leitung im Mittelstand sollte Patch-Zyklen für extern erreichbare Systeme so verkürzen, dass sie weit unter den 8 Tagen liegen.
+
+00:03:46.003 --> 00:03:51.493
+Weiter mit: Telekom steigt mit 100 Millionen Euro bei Mistral ein.
+
+00:03:51.493 --> 00:03:57.883
+Der T.Capital Tech Fund der Telekom hat 100 Millionen Euro in Mistrals Series-D-Runde investiert.
+
+00:03:57.883 --> 00:04:03.681
+T.Capital verwaltet nach Telekom-Angaben über 2 Milliarden Euro im Auftrag des Konzerns.
+
+00:04:03.681 --> 00:04:11.257
+Die Investition sei ein erster Schritt, die souveräne Infrastruktur der Telekom mit Mistrals Modellen zu verbinden.
+
+00:04:11.257 --> 00:04:14.024
+Eine Partnerschaft ist damit erst geplant.
+
+00:04:14.024 --> 00:04:26.277
+Ferri Abolhassan, Vorstand der Deutschen Telekom und CEO von T-Systems, sagt, Unternehmen müssten dieser Technologie vertrauen und zugleich die Kontrolle über ihre Daten behalten können.
+
+00:04:26.277 --> 00:04:28.517
+Was heißt das für Sie: Beobachten.
+
+00:04:28.517 --> 00:04:38.992
+Wer eine Alternative zu US-Anbietern sucht, sollte die Ankündigungen von Telekom und Mistral zu gemeinsamen Angeboten verfolgen, bevor Verträge geplant werden.
+
+00:04:38.992 --> 00:04:43.818
+Weiter mit: Microsoft Ignite: Office läuft in Copilot.
+
+00:04:43.818 --> 00:04:49.647
+Microsoft hat die allgemeine Verfügbarkeit von Word, Excel und PowerPoint in Copilot angekündigt.
+
+00:04:49.647 --> 00:04:54.996
+An der AI Transparency Initiative beteiligen sich laut Bericht über 40 große Unternehmen.
+
+00:04:54.996 --> 00:05:00.705
+Für die Autopilot-Agenten steht der Endpreis vor der allgemeinen Verfügbarkeit noch nicht fest.
+
+00:05:00.705 --> 00:05:09.298
+Die ausgewiesenen Arbeitsstunden, bei denen Agenten unterstützen, schätzt ein Modell, die tatsächlich gesparte Zeit wird nicht direkt gemessen.
+
+00:05:09.298 --> 00:05:18.914
+Kritisch bleibt das Vertrauen: Auf die Frage, ob man KI vertrauen kann, antwortete Microsoft-CEO Satya Nadella laut Bericht, per Definition könne man das nicht.
+
+00:05:18.914 --> 00:05:26.245
+Ob die Schutzmechanismen gegen Fehler, eigenmächtige Aktionen und Datenabfluss wirken, muss sich laut Bericht erst zeigen.
+
+00:05:26.245 --> 00:05:28.289
+Was heißt das für Sie: Beobachten.
+
+00:05:28.289 --> 00:05:37.423
+Wer Microsoft 365 nutzt, sollte Autopilot erst einplanen, wenn der Preis veröffentlicht ist, und die Stundenersparnis nicht als Business Case verwenden.
+
+00:05:38.823 --> 00:05:40.297
+Kurz notiert.
+
+00:05:40.297 --> 00:05:49.836
+Kurz notiert: Anthropic: Die Aktie lag nach dem Börsenstart bei 111,50 US-Dollar, 33 Prozent über dem IPO-Preis von 83 US-Dollar.
+
+00:05:49.836 --> 00:05:56.343
+Anthropic-Emission: Das Angebot bringt laut TechCrunch über 81 Milliarden US-Dollar ein.
+
+00:05:56.343 --> 00:06:05.956
+Steuerpläne: Donald Trump droht Unternehmen, die Rechenzentren im Ausland bauen, mit einer hohen Steuer, nannte aber kaum Details.
+
+00:06:07.356 --> 00:06:09.177
+Das Werkzeug der Woche.
+
+00:06:09.177 --> 00:06:14.803
+Inkling 2 Mini: Offenes Modell von Thinking Machines Lab für den lokalen Betrieb.
+
+00:06:14.803 --> 00:06:21.819
+Inkling 2 Mini hat rund 26 Milliarden Parameter insgesamt und 3 Milliarden aktive Parameter je Token.
+
+00:06:21.819 --> 00:06:32.516
+Laut Hugging Face führt es im Vergleich mit Gemma 4 31 Milliarden, Muse Glimmer, Qwen 3.8 27 Milliarden und Nemotron 3.5 Super VL in 32 von 48 Benchmarks.
+
+00:06:32.516 --> 00:06:44.185
+Nach informellen "vibe tests" halten die Autoren es für mindestens vergleichbar mit Qwen 3.8 27 Milliarden und sehen für diese Einschätzung weiteren Validierungsbedarf.
+
+00:06:44.185 --> 00:06:52.382
+Besonders nützlich für Teams, die ein Modell auf eigener Hardware testen wollen, weil die Daten dabei im Haus bleiben.
+
+00:06:52.382 --> 00:06:54.396
+Zum Beitrag bei Hugging Face.
+
+00:06:55.796 --> 00:06:57.467
+Der Fail der Woche.
+
+00:06:57.467 --> 00:07:08.613
+„Metas KI-Agent Muse soll Gespräche vermischen“ Interne Chats von Meta-Mitarbeitern zeigen laut Reuters Warnungen vor Muse, einer App mit über 10 Millionen Downloads.
+
+00:07:08.613 --> 00:07:14.455
+Ein Mitarbeiter schilderte demnach ein Gespräch, das "not my conversation" gewesen sei.
+
+00:07:14.455 --> 00:07:22.983
+Reuters konnte nicht klären, ob Muse echte Kontostände und andere sensible Daten fremder Nutzer ausgab oder die Angaben erfand.
+
+00:07:22.983 --> 00:07:25.668
+Meta spricht von vereinzelten Vorfällen.
+
+00:07:25.668 --> 00:07:33.592
+Reuters-eigene Tests deuteten laut Bericht darauf hin, dass das Problem andauerte und weitere Nutzer betreffen könnte.
+
+00:07:33.592 --> 00:07:41.381
+Ursache: Meta führt die Ausgaben auf einen Bug zurück, der das Modell halluzinieren ließ und inzwischen behoben ist.
+
+00:07:41.381 --> 00:07:50.781
+Was wir lernen: Agenten brauchen strikt getrennte Berechtigungen und Kontexte je Nutzer, bevor sie auf private Nachrichten zugreifen dürfen.
+
+00:07:52.181 --> 00:07:53.422
+Die Zahl der Woche.
+
+00:07:53.422 --> 00:08:01.128
+7,6 Stunden pro Woche: Durchschnittliche Zeitersparnis je Cisco-Beschäftigtem mit dem Agenten MyAgent, laut Cisco-COO.
+
+00:08:01.128 --> 00:08:13.797
+Cisco-COO Thimaya Subaiya nennt im Interview durchschnittlich etwa 7,6 Stunden Zeitersparnis pro Woche und Beschäftigtem durch den Agenten MyAgent, rund 90 Prozent der Beschäftigten nutzten ihn.
+
+00:08:13.797 --> 00:08:19.152
+Es ist eine Herstellerangabe aus dem eigenen Haus und kein unabhängiger Vergleich.
+
+00:08:19.152 --> 00:08:25.160
+Als Orientierung für eigene Pilotprojekte taugt sie, als Zusage für den Business Case nicht.
+
+00:08:26.560 --> 00:08:28.880
+Die Leseliste fürs Wochenende.
+
+00:08:28.880 --> 00:08:37.773
+Fürs Wochenende: Inkling 2 Mini: Technisch tiefes Stück zu Architektur und Benchmarks des offenen Modells (15 min).
+
+00:08:37.773 --> 00:08:48.908
+Muse privacy invasions are freaking out Meta staffers: Zugängliche Fallstudie, was bei Agenten mit Zugriff auf private Daten schiefgeht (8 min).
+
+00:08:48.908 --> 00:08:58.033
+Microsoft calls Copilot the new OS for work: Überblick über die Ignite-Ankündigungen für Microsoft-365-Kunden (6 min).
+
+00:08:59.433 --> 00:09:00.236
+Zum Ausblick.
+
+00:09:00.236 --> 00:09:08.940
+Konditionen der geplanten Telekom-Mistral-Partnerschaft: Sobald sie veröffentlicht sind, lässt sich ein Angebot mit US-Anbietern vergleichen.
+
+00:09:08.940 --> 00:09:17.213
+Ob sich bei Muse zeigt, dass echte Nutzerdaten ausgegeben wurden, entscheidet, ob Meta über den behobenen Bug hinaus nachbessern muss.
+
+00:09:18.613 --> 00:09:21.748
+Das war AI Weekly für die Kalenderwoche 47.
+
+00:09:21.748 --> 00:09:24.591
+Alle Quellen stehen in der Textfassung.
+
+00:09:24.591 --> 00:09:25.903
+Bis nächste Woche.
+
