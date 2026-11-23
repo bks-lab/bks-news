@@ -2,7 +2,7 @@
   "meta": {
     "description": "Story Memory: Tracks past newsletter stories to prevent duplicates",
     "version": "1.0",
-    "last_updated": "2026-11-15"
+    "last_updated": "2026-11-23"
   },
   "newsletters": {
     "2026-01-04": {
@@ -759,6 +759,54 @@
         "llama-cpp",
         "agenten"
       ]
+    },
+    "2026-11-22": {
+      "slug": "ai-weekly",
+      "type": "weekly",
+      "title": "AI Weekly #47/2026: OpenAI senkt mit GPT-6.2 Astra die API-Preise, BSI meldet nur noch 8 Tage bis zum Exploit",
+      "stories": [
+        {
+          "title": "OpenAI GPT-6.2: günstigeres Astra, erstmals \"High\" bei Selbstverbesserung",
+          "slug": "openai-gpt-6-2-guenstigeres-astra-erstmals-high-bei-selbstve",
+          "section": "story_of_week",
+          "source_domain": "openai.com"
+        },
+        {
+          "title": "BSI-Jahreslagebericht: nur noch 8 Tage bis zum Exploit",
+          "slug": "bsi-jahreslagebericht-nur-noch-8-tage-bis-zum-exploit",
+          "section": "top_story",
+          "source_domain": "bsi.bund.de"
+        },
+        {
+          "title": "Telekom steigt mit 100 Mio. Euro bei Mistral ein",
+          "slug": "telekom-steigt-mit-100-mio-euro-bei-mistral-ein",
+          "section": "top_story",
+          "source_domain": "telekom.com"
+        },
+        {
+          "title": "Microsoft Ignite: Office läuft in Copilot",
+          "slug": "microsoft-ignite-office-laeuft-in-copilot",
+          "section": "top_story",
+          "source_domain": "arstechnica.com"
+        }
+      ],
+      "quick_hits": [
+        "Anthropic",
+        "Anthropic-Emission",
+        "Steuerpläne"
+      ],
+      "all_tags": [
+        "ai",
+        "weekly",
+        "openai",
+        "gpt-6-2",
+        "bsi",
+        "cybersicherheit",
+        "mistral",
+        "telekom",
+        "microsoft",
+        "copilot"
+      ]
     }
   },
   "index": {
@@ -767,7 +815,7 @@
         "2026-02-01"
       ],
       "arstechnica.com": [
-        "2026-11-01"
+        "2026-11-22"
       ],
       "blog.google": [
         "2026-01-11"
@@ -776,7 +824,7 @@
         "2026-11-08"
       ],
       "bsi.bund.de": [
-        "2026-10-25"
+        "2026-11-22"
       ],
       "cnbc.com": [
         "2026-02-08"
@@ -803,13 +851,16 @@
         "2026-01-11"
       ],
       "openai.com": [
-        "2025-12-21"
+        "2026-11-22"
       ],
       "scmp.com": [
         "2026-01-04"
       ],
       "techcrunch.com": [
         "2026-02-08"
+      ],
+      "telekom.com": [
+        "2026-11-22"
       ],
       "the-decoder.com": [
         "2026-10-25"
@@ -841,7 +892,7 @@
         "2026-11-15"
       ],
       "ai": [
-        "2026-11-15"
+        "2026-11-22"
       ],
       "ai-act": [
         "2026-11-15"
@@ -854,6 +905,9 @@
       ],
       "bci": [
         "2026-01-18"
+      ],
+      "bsi": [
+        "2026-11-22"
       ],
       "ces": [
         "2026-01-04"
@@ -879,6 +933,9 @@
       "cohere": [
         "2026-11-01"
       ],
+      "copilot": [
+        "2026-11-22"
+      ],
       "copyright": [
         "2026-02-01"
       ],
@@ -889,7 +946,7 @@
         "2026-10-19"
       ],
       "cybersicherheit": [
-        "2026-10-19"
+        "2026-11-22"
       ],
       "daten-omnibus": [
         "2026-10-25"
@@ -933,6 +990,9 @@
       "google": [
         "2026-10-19"
       ],
+      "gpt-6-2": [
+        "2026-11-22"
+      ],
       "grok": [
         "2026-02-08"
       ],
@@ -973,10 +1033,10 @@
         "2026-02-01"
       ],
       "microsoft": [
-        "2026-01-11"
+        "2026-11-22"
       ],
       "mistral": [
-        "2026-11-08"
+        "2026-11-22"
       ],
       "nasa": [
         "2026-02-01"
@@ -991,7 +1051,7 @@
         "2026-11-08"
       ],
       "openai": [
-        "2026-11-08"
+        "2026-11-22"
       ],
       "oracle": [
         "2026-11-01"
@@ -1020,8 +1080,11 @@
       "stackit": [
         "2026-11-01"
       ],
+      "telekom": [
+        "2026-11-22"
+      ],
       "weekly": [
-        "2026-11-15"
+        "2026-11-22"
       ],
       "zero-days": [
         "2026-02-08"
@@ -1072,7 +1135,11 @@
       "nvidia-chef-huang-tritt-zurueck-was-it-einkaeufer-jetzt-prue": "2026-11-15",
       "eu-omnibus-ai-act-pflichten-ruecken-nach-hinten": "2026-11-15",
       "anthropic-nennt-handelsstart-und-preisspanne": "2026-11-15",
-      "claude-for-manufacturing-plugin-fuer-die-fertigung": "2026-11-15"
+      "claude-for-manufacturing-plugin-fuer-die-fertigung": "2026-11-15",
+      "openai-gpt-6-2-guenstigeres-astra-erstmals-high-bei-selbstve": "2026-11-22",
+      "bsi-jahreslagebericht-nur-noch-8-tage-bis-zum-exploit": "2026-11-22",
+      "telekom-steigt-mit-100-mio-euro-bei-mistral-ein": "2026-11-22",
+      "microsoft-ignite-office-laeuft-in-copilot": "2026-11-22"
     }
   }
 }
