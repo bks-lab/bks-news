@@ -2,7 +2,7 @@
   "meta": {
     "description": "Story Memory: Tracks past newsletter stories to prevent duplicates",
     "version": "1.0",
-    "last_updated": "2026-11-23"
+    "last_updated": "2026-11-29"
   },
   "newsletters": {
     "2026-01-04": {
@@ -807,6 +807,53 @@
         "microsoft",
         "copilot"
       ]
+    },
+    "2026-11-29": {
+      "slug": "ai-weekly",
+      "type": "weekly",
+      "title": "AI Weekly #48/2026: SAP prüft laut Bericht erneut einen großen Stellenabbau",
+      "stories": [
+        {
+          "title": "SAP prüft laut Bericht erneut einen großen Stellenabbau: Was CIOs vor Verlängerungen 2027 klären sollten",
+          "slug": "sap-prueft-laut-bericht-erneut-einen-grossen-stellenabbau-wa",
+          "section": "story_of_week",
+          "source_domain": "computerwoche.de"
+        },
+        {
+          "title": "BSI: Offensive agentische KI verschärft die Bedrohungslage",
+          "slug": "bsi-offensive-agentische-ki-verschaerft-die-bedrohungslage",
+          "section": "top_story",
+          "source_domain": "bsi.bund.de"
+        },
+        {
+          "title": "Claude Ship: KI-Agenten prüfen, korrigieren und genehmigen Pull Requests",
+          "slug": "claude-ship-ki-agenten-pruefen-korrigieren-und-genehmigen-pu",
+          "section": "top_story",
+          "source_domain": "techrepublic.com"
+        },
+        {
+          "title": "Polizei in NRW ersetzt Palantir durch Celonis",
+          "slug": "polizei-in-nrw-ersetzt-palantir-durch-celonis",
+          "section": "top_story",
+          "source_domain": "computerwoche.de"
+        }
+      ],
+      "quick_hits": [
+        "KI-Urheberrecht",
+        "Abmahnung",
+        "SAP-Sicherheit"
+      ],
+      "all_tags": [
+        "ai",
+        "weekly",
+        "sap",
+        "bsi",
+        "cybersecurity",
+        "claude",
+        "github",
+        "palantir",
+        "urheberrecht"
+      ]
     }
   },
   "index": {
@@ -824,13 +871,13 @@
         "2026-11-08"
       ],
       "bsi.bund.de": [
-        "2026-11-22"
+        "2026-11-29"
       ],
       "cnbc.com": [
         "2026-02-08"
       ],
       "computerwoche.de": [
-        "2026-11-15"
+        "2026-11-29"
       ],
       "fortune.com": [
         "2026-02-01"
@@ -858,6 +905,9 @@
       ],
       "techcrunch.com": [
         "2026-02-08"
+      ],
+      "techrepublic.com": [
+        "2026-11-29"
       ],
       "telekom.com": [
         "2026-11-22"
@@ -892,7 +942,7 @@
         "2026-11-15"
       ],
       "ai": [
-        "2026-11-22"
+        "2026-11-29"
       ],
       "ai-act": [
         "2026-11-15"
@@ -907,7 +957,7 @@
         "2026-01-18"
       ],
       "bsi": [
-        "2026-11-22"
+        "2026-11-29"
       ],
       "ces": [
         "2026-01-04"
@@ -922,7 +972,7 @@
         "2026-01-04"
       ],
       "claude": [
-        "2026-02-08"
+        "2026-11-29"
       ],
       "claude-code": [
         "2026-01-25"
@@ -944,6 +994,9 @@
       ],
       "cra": [
         "2026-10-19"
+      ],
+      "cybersecurity": [
+        "2026-11-29"
       ],
       "cybersicherheit": [
         "2026-11-22"
@@ -985,7 +1038,7 @@
         "2026-02-01"
       ],
       "github": [
-        "2026-11-08"
+        "2026-11-29"
       ],
       "google": [
         "2026-10-19"
@@ -1056,6 +1109,9 @@
       "oracle": [
         "2026-11-01"
       ],
+      "palantir": [
+        "2026-11-29"
+      ],
       "rechenzentren": [
         "2026-11-08"
       ],
@@ -1067,6 +1123,9 @@
       ],
       "rubin": [
         "2026-01-11"
+      ],
+      "sap": [
+        "2026-11-29"
       ],
       "security": [
         "2026-02-08"
@@ -1083,8 +1142,11 @@
       "telekom": [
         "2026-11-22"
       ],
+      "urheberrecht": [
+        "2026-11-29"
+      ],
       "weekly": [
-        "2026-11-22"
+        "2026-11-29"
       ],
       "zero-days": [
         "2026-02-08"
@@ -1139,7 +1201,11 @@
       "openai-gpt-6-2-guenstigeres-astra-erstmals-high-bei-selbstve": "2026-11-22",
       "bsi-jahreslagebericht-nur-noch-8-tage-bis-zum-exploit": "2026-11-22",
       "telekom-steigt-mit-100-mio-euro-bei-mistral-ein": "2026-11-22",
-      "microsoft-ignite-office-laeuft-in-copilot": "2026-11-22"
+      "microsoft-ignite-office-laeuft-in-copilot": "2026-11-22",
+      "sap-prueft-laut-bericht-erneut-einen-grossen-stellenabbau-wa": "2026-11-29",
+      "bsi-offensive-agentische-ki-verschaerft-die-bedrohungslage": "2026-11-29",
+      "claude-ship-ki-agenten-pruefen-korrigieren-und-genehmigen-pu": "2026-11-29",
+      "polizei-in-nrw-ersetzt-palantir-durch-celonis": "2026-11-29"
     }
   }
 }
