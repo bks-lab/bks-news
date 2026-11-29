@@ -1,0 +1,320 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:01.386
+AI Weekly, week 48.
+
+00:00:01.386 --> 00:00:04.813
+The weekly briefing on artificial intelligence.
+
+00:00:04.813 --> 00:00:09.919
+Created automatically with AI, not read by a human before publication.
+
+00:00:09.919 --> 00:00:12.763
+Please report errors to ai@bks-lab.com.
+
+00:00:14.163 --> 00:00:15.039
+The key points.
+
+00:00:15.039 --> 00:00:19.184
+SAP: The company is reportedly considering cutting another 10,000 jobs.
+
+00:00:19.184 --> 00:00:24.906
+According to a spokesperson, roles will change, and no decision has been made on further measures.
+
+00:00:24.906 --> 00:00:30.978
+BSI: Agentic attack tools can attack targets largely on their own, even with freely available AI models.
+
+00:00:30.978 --> 00:00:38.626
+Claude Ship: An approval by Claude counts as a real approval on GitHub and, depending on branch protection, can be enough to merge.
+
+00:00:38.626 --> 00:00:45.691
+NRW: The police are replacing Palantir with Munich-based Celonis, and the new contract runs for a maximum of seven years.
+
+00:00:47.091 --> 00:00:49.311
+Our story of the week.
+
+00:00:49.311 --> 00:00:55.098
+SAP reportedly weighs another major round of job cuts: What CIOs should clarify before 2027 renewals.
+
+00:00:55.098 --> 00:01:02.088
+SAP is reportedly considering cutting another 10,000 jobs, after the company restructured around 10,000 positions in 2024.
+
+00:01:02.088 --> 00:01:12.000
+According to the Bloomberg report, relayed by Computerwoche in an article based on CIO.com, the areas likely to be affected include the product organization and engineering.
+
+00:01:12.000 --> 00:01:15.037
+SAP did not comment directly on the Bloomberg report.
+
+00:01:15.037 --> 00:01:21.167
+A company spokesperson pointed to the rapid change driven by AI and the ongoing review of the organization.
+
+00:01:21.167 --> 00:01:27.470
+The company also announced that roles and functions will change over time in the course of this restructuring.
+
+00:01:27.470 --> 00:01:33.829
+An SAP company spokesperson added that, beyond this, no decisions had yet been made regarding further measures.
+
+00:01:33.829 --> 00:01:42.367
+Unlike the 2024 restructuring, when headcount did not fall on balance, the focus now apparently is mainly on lower costs, according to Computerwoche.
+
+00:01:42.367 --> 00:01:46.721
+For the workforce, this would likely mean a reduction of about nine percent.
+
+00:01:46.721 --> 00:01:53.310
+In the view of analysts, the assumption behind the plan is that AI could reduce the need for staff in the long run.
+
+00:01:53.310 --> 00:02:01.732
+Pareekh Jain, CEO of Pareekh Consulting, sees this potential in areas including software development, testing, customer support and implementation.
+
+00:02:01.732 --> 00:02:13.650
+Sanchit Vir Gogia, Chief Analyst at Greyhound Research, describes the difference from the first round this way: SAP's 2024 program changed who works there, while this time the question is how many work there.
+
+00:02:13.650 --> 00:02:21.786
+According to Gogia, SAP CFO Dominik Asam has already announced an end to headcount growth and named a five-digit number of affected employees.
+
+00:02:21.786 --> 00:02:27.802
+Critical voices: In Gogia's view, SAP's plans for the future do not require cutting at least 10,000 jobs.
+
+00:02:27.802 --> 00:02:32.615
+As he sees it, CIOs with experience from the 2024 round have reason to be concerned.
+
+00:02:32.615 --> 00:02:36.281
+This time, in his assessment, support will have to prove itself.
+
+00:02:36.281 --> 00:02:43.271
+Gogia advises CIOs to ask in writing, before every renewal due in 2027, which committed services depend on affected teams.
+
+00:02:43.271 --> 00:02:49.287
+He also advises them to ask which metrics SAP will use to demonstrate that service levels are maintained.
+
+00:02:49.287 --> 00:02:51.178
+What it means for you: Check now.
+
+00:02:51.178 --> 00:03:01.606
+IT leadership and procurement should ask in writing, before every SAP renewal for 2027, which committed services depend on affected teams and how SAP will demonstrate service levels.
+
+00:03:03.006 --> 00:03:08.354
+Next: BSI: Offensive agentic AI worsens the threat situation.
+
+00:03:08.354 --> 00:03:22.234
+Largely autonomous attacks with AI agents do not require access to current frontier models, meaning the newest generation of advanced models, according to Germany's Federal Office for Information Security (BSI).
+
+00:03:22.234 --> 00:03:30.982
+Software toolkits such as Artex, CAIRN or PentAGI can control AI agents and can also be run with freely available open-weight models.
+
+00:03:30.982 --> 00:03:38.810
+In the agency's assessment, this lowers costs significantly and allows such attacks to spread considerably more widely.
+
+00:03:38.810 --> 00:03:46.967
+According to the BSI, a defining feature is that many different known techniques can be tried out this way at machine speed.
+
+00:03:46.967 --> 00:03:56.505
+The BSI examined the approach as part of the AI Safety and Security Institute Germany and can confirm the capabilities based on its own findings.
+
+00:03:56.505 --> 00:04:04.530
+In its press release, the BSI considers it possible that very cheap autonomous attacks will trigger a wave of new attacks.
+
+00:04:04.530 --> 00:04:18.410
+The release also contains an appeal to public authorities, companies and other organizations: they urgently need to become more resilient, implement protective measures, and draw up and rehearse emergency plans.
+
+00:04:18.410 --> 00:04:28.014
+In addition, the BSI advises companies still working on the basics to launch an immediate action program that prioritizes quickly effective steps.
+
+00:04:28.014 --> 00:04:37.683
+According to the agency, two tasks take priority: being able to respond to security incidents and closing the most easily exploitable entry points.
+
+00:04:37.683 --> 00:04:39.854
+What it means for you: Check now.
+
+00:04:39.854 --> 00:04:51.497
+Those responsible for IT security should develop and rehearse emergency plans and, where there are gaps in the basics, start with incident response and the easiest attack paths.
+
+00:04:51.497 --> 00:04:56.917
+Next: Claude Ship: AI agents review, fix and approve pull requests.
+
+00:04:56.917 --> 00:05:06.195
+When Claude approves a pull request, it counts as a real GitHub approval and, depending on branch protection rules, can be enough to merge, TechRepublic reports.
+
+00:05:06.195 --> 00:05:13.399
+Anthropic introduced Claude Ship on November 23, a package of three AI agents for organizations on Claude Team or Enterprise.
+
+00:05:13.399 --> 00:05:19.739
+Code Review is generally available, while PR Steward for fixes and Claude Approvals for approvals are in beta.
+
+00:05:19.739 --> 00:05:23.773
+Teams define when Claude may approve in the file.claude/approvals.yml.
+
+00:05:23.773 --> 00:05:27.115
+Anthropic recommends starting in an observation-only mode.
+
+00:05:27.115 --> 00:05:35.933
+According to Anthropic's documentation, a typical code review costs 15 to 25 US dollars, billed by tokens and separately from the plan's usage allowance.
+
+00:05:35.933 --> 00:05:43.309
+If a review runs after every push, this can become considerably more expensive than a one-time check, according to TechRepublic.
+
+00:05:43.309 --> 00:05:47.286
+On average, a review takes about 20 minutes, according to the vendor.
+
+00:05:47.286 --> 00:05:59.907
+According to TechRepublic, Claude Ship is not available to organizations with Zero Data Retention (no data storage at the provider), with Anthropic's HIPAA configuration for US health data or with customer-managed keys.
+
+00:05:59.907 --> 00:06:04.921
+Anthropic also warns that agents can be manipulated when they evaluate review comments.
+
+00:06:04.921 --> 00:06:06.823
+What it means for you: Check now.
+
+00:06:06.823 --> 00:06:17.657
+Those responsible for GitHub repositories should clarify, before testing Claude Approvals, whether a single automated approval is already enough to merge under the branch protection rules.
+
+00:06:17.657 --> 00:06:21.641
+Next: NRW police replace Palantir with Celonis.
+
+00:06:21.641 --> 00:06:31.336
+Following a Europe-wide tender for data analysis, the police in North Rhine-Westphalia (NRW) have chosen Munich-based Celonis, and the contract runs for a maximum of seven years.
+
+00:06:31.336 --> 00:06:36.838
+According to Handelsblatt, as cited by Computerwoche, Palantir did not submit a bid in the procedure.
+
+00:06:36.838 --> 00:06:41.794
+The switch includes a transition phase: the contract with Palantir runs until October 2027.
+
+00:06:41.794 --> 00:06:49.692
+According to Computerwoche, the goals also include retaining control over the operation and processing of sensitive police data in the long term.
+
+00:06:49.692 --> 00:07:01.076
+Herbert Reul, Interior Minister of the state of North Rhine-Westphalia, said the police must analyze data quickly and securely, and that a German provider had now been found that offers exactly what is needed.
+
+00:07:01.076 --> 00:07:02.656
+What it means for you: Watch.
+
+00:07:02.656 --> 00:07:11.044
+IT leaders planning to switch data analysis vendors should include a transition phase and control over operations and data in their requirements early on.
+
+00:07:12.444 --> 00:07:13.383
+In brief.
+
+00:07:13.383 --> 00:07:26.069
+In brief: AI copyright: Germany's federal government proposes remuneration for AI-generated content too, only for rights holders who provide works free for training, and warns new rules could make foundation models costlier.
+
+00:07:26.069 --> 00:07:38.812
+Formal warning: The Lower Saxony consumer advice center has issued cease-and-desist warnings to OpenAI and Anthropic, objecting, depending on the provider, to price clauses, prices without tax or unclear subscription changes.
+
+00:07:38.812 --> 00:07:50.025
+SAP security: SAP reports a possible cyberattack, apparently involving GitHub, leaves systems and scale open and has so far found no unauthorized access to customer business data, according to Chip.
+
+00:07:51.425 --> 00:07:52.549
+Tool of the week.
+
+00:07:52.549 --> 00:07:57.231
+Shirudo: Interim protection for Linux systems still waiting for a patch.
+
+00:07:57.231 --> 00:08:01.718
+OpenAI and Cisco offer the open-source tool free of charge on GitHub.
+
+00:08:01.718 --> 00:08:09.196
+It is meant to bridge the time in which a patch is still being tested and rolled out, which can take days or weeks.
+
+00:08:09.196 --> 00:08:17.909
+The protection programs are called Shields: they specifically block the behavior a vulnerability depends on and work without a reboot.
+
+00:08:17.909 --> 00:08:24.607
+They are cryptographically signed, checked before loading and only go live with an operator's approval.
+
+00:08:24.607 --> 00:08:31.044
+Technically, Shirudo uses eBPF, which lets small programs run inside the operating system on Linux.
+
+00:08:31.044 --> 00:08:36.701
+Production use, however, requires a TPM 2.0 chip and a kernel with the Shirudo patches.
+
+00:08:36.701 --> 00:08:46.520
+The developers ran a test themselves under their own conditions: a Java4Shell attack attempt failed against the Shield, and Elasticsearch kept running.
+
+00:08:46.520 --> 00:08:48.861
+Help Net Security report on Shirudo.
+
+00:08:50.261 --> 00:08:51.439
+Fail of the week.
+
+00:08:51.439 --> 00:09:05.788
+"Data stolen, notice only on the website" According to The Register, the European Commission has confirmed that attackers stole names and email addresses of people outside the EU institutions, and the EU Academy learning platform is among the compromised systems.
+
+00:09:05.788 --> 00:09:13.536
+According to the report, the Commission had not yet determined how many people are affected and whether further personal data was compromised.
+
+00:09:13.536 --> 00:09:18.555
+It did not contact those affected directly but published a notice on the platform's website.
+
+00:09:18.555 --> 00:09:23.247
+The notice warns of targeted phishing emails (spearphishing), identity abuse and spam.
+
+00:09:23.247 --> 00:09:36.014
+Commission spokesperson Thomas Regnier said of the approach: "There was no reach out to individual users, but rather a general message to all users on the website out of transparency," Thomas Regnier, European Commission spokesperson.
+
+00:09:36.014 --> 00:09:41.852
+According to a separate notice, the platform is offline for a rebuild from November 11 to January 14, 2027.
+
+00:09:41.852 --> 00:09:47.362
+A spokesperson left unanswered The Register's question as to whether this is connected to the attack.
+
+00:09:47.362 --> 00:09:52.164
+The European Data Protection Supervisor was informed in stages, according to its office.
+
+00:09:52.164 --> 00:10:00.402
+Attack tool: The Commission confirmed that the attackers used an AI-assisted hacking tool, and the suspicious activity had been detected on October 22.
+
+00:10:00.402 --> 00:10:08.968
+What we learn: A notice on a website only reaches those who visit it, so informing affected people directly belongs in the emergency plan as a separate item.
+
+00:10:10.368 --> 00:10:11.481
+Number of the week.
+
+00:10:11.481 --> 00:10:16.693
+3 times: Expected server price level compared with 2024, according to a Gartner forecast.
+
+00:10:16.693 --> 00:10:24.364
+Gartner expects server prices to reach three times their 2024 level, although the IT-Online report gives no point in time for this.
+
+00:10:24.364 --> 00:10:31.919
+According to the forecast, data center systems are likely to remain the fastest-growing segment of IT spending in Europe in 2027.
+
+00:10:31.919 --> 00:10:37.248
+Anyone budgeting for server purchases should therefore review price assumptions separately.
+
+00:10:38.648 --> 00:10:40.579
+The reading list for the weekend.
+
+00:10:40.579 --> 00:10:49.882
+For the weekend: Anthropic Launches Claude Ship to Review, Fix and Approve GitHub Pull Requests: Practical checks before an agent gets approval rights (6 min).
+
+00:10:49.882 --> 00:10:59.478
+Linux patches can take weeks, and OpenAI and Cisco built Shirudo to help in the meantime: A technical introduction to the Shields, including the test setup (3 min).
+
+00:10:59.478 --> 00:11:08.138
+Bundesregierung will KI-Anbieter zur Kasse bitten: An accessible overview in German of how the proposed remuneration model is meant to work (3 min).
+
+00:11:09.538 --> 00:11:10.289
+The outlook.
+
+00:11:10.289 --> 00:11:20.180
+SAP: Analyst Gogia is calling on the executive board to disclose, for each functional area and before the January financial results, where jobs are to be cut.
+
+00:11:20.180 --> 00:11:23.372
+This would show whether support teams are affected.
+
+00:11:23.372 --> 00:11:32.825
+EU copyright: In the second quarter of 2027, the Commission is expected to present a legislative package that touches on copyright, among other things.
+
+00:11:32.825 --> 00:11:46.659
+Police software: The Palantir contracts in Bavaria and Hesse end in 2027, the one in Baden-Württemberg in 2030, and according to Computerwoche, these states could also switch to German or European providers in the future.
+
+00:11:48.059 --> 00:11:49.817
+That was AI Weekly for week 48.
+
+00:11:49.817 --> 00:11:52.029
+All sources are in the written edition.
+
+00:11:52.029 --> 00:11:52.936
+Until next week.
+
