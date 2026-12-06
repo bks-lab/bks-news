@@ -2,7 +2,7 @@
   "meta": {
     "description": "Story Memory: Tracks past newsletter stories to prevent duplicates",
     "version": "1.0",
-    "last_updated": "2026-11-29"
+    "last_updated": "2026-12-06"
   },
   "newsletters": {
     "2026-01-04": {
@@ -854,6 +854,52 @@
         "palantir",
         "urheberrecht"
       ]
+    },
+    "2026-12-06": {
+      "slug": "ai-weekly",
+      "type": "weekly",
+      "title": "AI Weekly #49/2026: ChatGPT Dots startet in Europa, das BSI drängt auf quantensichere Kryptografie",
+      "stories": [
+        {
+          "title": "ChatGPT Dots: Proaktive Agenten sind jetzt auch im EWR und in der Schweiz verfügbar",
+          "slug": "chatgpt-dots-proaktive-agenten-sind-jetzt-auch-im-ewr-und-in",
+          "section": "story_of_week",
+          "source_domain": "golem.de"
+        },
+        {
+          "title": "BSI: Kryptografische Abhängigkeiten jetzt inventarisieren",
+          "slug": "bsi-kryptografische-abhaengigkeiten-jetzt-inventarisieren",
+          "section": "top_story",
+          "source_domain": "bsi.bund.de"
+        },
+        {
+          "title": "Datenschutzaufsicht: Der Bund will die Aufsicht beim BfDI bündeln",
+          "slug": "datenschutzaufsicht-der-bund-will-die-aufsicht-beim-bfdi-bue",
+          "section": "top_story",
+          "source_domain": "netzpolitik.org"
+        },
+        {
+          "title": "Amazon Ergo: offene Gewichte, aber keine Open-Source-Lizenz",
+          "slug": "amazon-ergo-offene-gewichte-aber-keine-open-source-lizenz",
+          "section": "top_story",
+          "source_domain": "heise.de"
+        }
+      ],
+      "quick_hits": [
+        "KI-Verbot",
+        "Aikido",
+        "Fritz"
+      ],
+      "all_tags": [
+        "ai",
+        "weekly",
+        "openai",
+        "agenten",
+        "datenschutz",
+        "kryptografie",
+        "open-weights",
+        "ai-act"
+      ]
     }
   },
   "index": {
@@ -871,7 +917,7 @@
         "2026-11-08"
       ],
       "bsi.bund.de": [
-        "2026-11-29"
+        "2026-12-06"
       ],
       "cnbc.com": [
         "2026-02-08"
@@ -885,14 +931,17 @@
       "gizmodo.com": [
         "2026-01-04"
       ],
+      "golem.de": [
+        "2026-12-06"
+      ],
       "google.com": [
         "2025-12-14"
       ],
       "heise.de": [
-        "2026-11-15"
+        "2026-12-06"
       ],
       "netzpolitik.org": [
-        "2026-10-25"
+        "2026-12-06"
       ],
       "nvidianews.nvidia.com": [
         "2026-01-11"
@@ -939,13 +988,13 @@
         "2026-01-18"
       ],
       "agenten": [
-        "2026-11-15"
+        "2026-12-06"
       ],
       "ai": [
-        "2026-11-29"
+        "2026-12-06"
       ],
       "ai-act": [
-        "2026-11-15"
+        "2026-12-06"
       ],
       "aleph-alpha": [
         "2026-11-01"
@@ -1005,7 +1054,7 @@
         "2026-10-25"
       ],
       "datenschutz": [
-        "2026-10-25"
+        "2026-12-06"
       ],
       "davos": [
         "2026-01-25"
@@ -1070,6 +1119,9 @@
       "ki-strategie": [
         "2026-11-08"
       ],
+      "kryptografie": [
+        "2026-12-06"
+      ],
       "lawsuit": [
         "2026-02-01"
       ],
@@ -1103,8 +1155,11 @@
       "open-source": [
         "2026-11-08"
       ],
+      "open-weights": [
+        "2026-12-06"
+      ],
       "openai": [
-        "2026-11-22"
+        "2026-12-06"
       ],
       "oracle": [
         "2026-11-01"
@@ -1146,7 +1201,7 @@
         "2026-11-29"
       ],
       "weekly": [
-        "2026-11-29"
+        "2026-12-06"
       ],
       "zero-days": [
         "2026-02-08"
@@ -1205,7 +1260,11 @@
       "sap-prueft-laut-bericht-erneut-einen-grossen-stellenabbau-wa": "2026-11-29",
       "bsi-offensive-agentische-ki-verschaerft-die-bedrohungslage": "2026-11-29",
       "claude-ship-ki-agenten-pruefen-korrigieren-und-genehmigen-pu": "2026-11-29",
-      "polizei-in-nrw-ersetzt-palantir-durch-celonis": "2026-11-29"
+      "polizei-in-nrw-ersetzt-palantir-durch-celonis": "2026-11-29",
+      "chatgpt-dots-proaktive-agenten-sind-jetzt-auch-im-ewr-und-in": "2026-12-06",
+      "bsi-kryptografische-abhaengigkeiten-jetzt-inventarisieren": "2026-12-06",
+      "datenschutzaufsicht-der-bund-will-die-aufsicht-beim-bfdi-bue": "2026-12-06",
+      "amazon-ergo-offene-gewichte-aber-keine-open-source-lizenz": "2026-12-06"
     }
   }
 }
